@@ -97,6 +97,13 @@
           "m": 90,
           "n": 10
         }
+      },
+      "startingStars": 1,
+      "unlockCost": {
+        "chips": 0
+      },
+      "recruitment": {
+        "method": "starter"
       }
     },
     {
@@ -197,90 +204,397 @@
           "m": 58.5,
           "n": 6.5
         }
+      },
+      "startingStars": 1,
+      "unlockCost": {
+        "chips": 0
+      },
+      "recruitment": {
+        "method": "starter"
       }
     },
     {
       "id": "blocky",
       "name": "Blocky",
-      "role": null,
-      "position": null,
+      "role": "Damage",
+      "position": "Front",
       "skills": [],
-      "stats": {}
+      "stats": {
+        "maxHp": 1150,
+        "basicDamage": 110,
+        "skillPower": 75,
+        "armor": 35,
+        "reality": 20,
+        "attackInterval": 1.3,
+        "maxEnergy": 1000
+      },
+      "startingStars": 2,
+      "unlockCost": {
+        "chips": 30
+      },
+      "statReferenceLevel": 1,
+      "growth": {
+        "maxHp": {
+          "m": 1035,
+          "n": 115
+        },
+        "basicDamage": {
+          "m": 99,
+          "n": 11
+        },
+        "skillPower": {
+          "m": 67.5,
+          "n": 7.5
+        }
+      },
+      "recruitment": {
+        "method": "rescueAndChips"
+      }
     },
     {
       "id": "david",
       "name": "David",
-      "role": null,
-      "position": null,
+      "role": "Tank",
+      "position": "Front",
       "skills": [],
-      "stats": {}
+      "stats": {
+        "maxHp": 1800,
+        "basicDamage": 55,
+        "skillPower": 40,
+        "armor": 65,
+        "reality": 35,
+        "attackInterval": 1.8,
+        "maxEnergy": 1000
+      },
+      "startingStars": 1,
+      "unlockCost": {
+        "chips": 10
+      },
+      "statReferenceLevel": 1,
+      "growth": {
+        "maxHp": {
+          "m": 1620,
+          "n": 180
+        },
+        "basicDamage": {
+          "m": 49.5,
+          "n": 5.5
+        },
+        "skillPower": {
+          "m": 36,
+          "n": 4
+        }
+      },
+      "recruitment": {
+        "method": "rescueAndChips"
+      }
     },
     {
       "id": "eraser",
       "name": "Eraser",
-      "role": null,
-      "position": null,
+      "role": "Tank",
+      "position": "Front",
       "skills": [],
-      "stats": {}
+      "stats": {
+        "maxHp": 1550,
+        "basicDamage": 75,
+        "skillPower": 45,
+        "armor": 55,
+        "reality": 25,
+        "attackInterval": 1.5,
+        "maxEnergy": 1000
+      },
+      "startingStars": 1,
+      "unlockCost": {
+        "chips": 10
+      },
+      "statReferenceLevel": 1,
+      "growth": {
+        "maxHp": {
+          "m": 1395,
+          "n": 155
+        },
+        "basicDamage": {
+          "m": 67.5,
+          "n": 7.5
+        },
+        "skillPower": {
+          "m": 40.5,
+          "n": 4.5
+        }
+      },
+      "recruitment": {
+        "method": "rescueAndChips"
+      }
     },
     {
       "id": "firey",
       "name": "Firey",
-      "role": null,
-      "position": null,
+      "role": "Damage",
+      "position": "Mid",
       "skills": [],
-      "stats": {}
+      "stats": {
+        "maxHp": 950,
+        "basicDamage": 110,
+        "skillPower": 115,
+        "armor": 20,
+        "reality": 30,
+        "attackInterval": 1.4,
+        "maxEnergy": 1000
+      },
+      "startingStars": 2,
+      "unlockCost": {
+        "chips": 30
+      },
+      "statReferenceLevel": 1,
+      "growth": {
+        "maxHp": {
+          "m": 855,
+          "n": 95
+        },
+        "basicDamage": {
+          "m": 99,
+          "n": 11
+        },
+        "skillPower": {
+          "m": 103.5,
+          "n": 11.5
+        }
+      },
+      "recruitment": {
+        "method": "rescueAndChips"
+      }
     },
     {
       "id": "flower",
       "name": "Flower",
-      "role": null,
-      "position": null,
+      "role": "Damage",
+      "position": "Front",
       "skills": [],
-      "stats": {}
+      "stats": {
+        "maxHp": 1200,
+        "basicDamage": 125,
+        "skillPower": 85,
+        "armor": 30,
+        "reality": 25,
+        "attackInterval": 1.3,
+        "maxEnergy": 1000
+      },
+      "startingStars": 2,
+      "unlockCost": {
+        "chips": 30
+      },
+      "statReferenceLevel": 1,
+      "growth": {
+        "maxHp": {
+          "m": 1080,
+          "n": 120
+        },
+        "basicDamage": {
+          "m": 112.5,
+          "n": 12.5
+        },
+        "skillPower": {
+          "m": 76.5,
+          "n": 8.5
+        }
+      },
+      "recruitment": {
+        "method": "rescueAndChips"
+      }
     },
     {
       "id": "golfball",
       "name": "Golf Ball",
-      "role": null,
-      "position": null,
+      "role": "Support",
+      "position": "Back",
       "skills": [],
-      "stats": {}
+      "stats": {
+        "maxHp": 780,
+        "basicDamage": 40,
+        "skillPower": 160,
+        "armor": 15,
+        "reality": 45,
+        "attackInterval": 1.6,
+        "maxEnergy": 1000
+      },
+      "startingStars": 2,
+      "unlockCost": {
+        "chips": 30
+      },
+      "statReferenceLevel": 1,
+      "growth": {
+        "maxHp": {
+          "m": 702,
+          "n": 78
+        },
+        "basicDamage": {
+          "m": 36,
+          "n": 4
+        },
+        "skillPower": {
+          "m": 144,
+          "n": 16
+        }
+      },
+      "recruitment": {
+        "method": "rescueAndChips"
+      }
     },
     {
       "id": "liy",
       "name": "Liy",
-      "role": null,
-      "position": null,
+      "role": "Control",
+      "position": "Mid",
       "skills": [],
-      "stats": {}
+      "stats": {
+        "maxHp": 1050,
+        "basicDamage": 80,
+        "skillPower": 120,
+        "armor": 30,
+        "reality": 40,
+        "attackInterval": 1.4,
+        "maxEnergy": 1000
+      },
+      "startingStars": 2,
+      "unlockCost": {
+        "chips": 30
+      },
+      "statReferenceLevel": 1,
+      "growth": {
+        "maxHp": {
+          "m": 945,
+          "n": 105
+        },
+        "basicDamage": {
+          "m": 72,
+          "n": 8
+        },
+        "skillPower": {
+          "m": 108,
+          "n": 12
+        }
+      },
+      "recruitment": {
+        "method": "rescueAndChips"
+      }
     },
     {
       "id": "four",
       "name": "Four",
-      "role": null,
-      "position": null,
+      "role": "Mixed",
+      "position": "Mid",
       "skills": [],
-      "stats": {},
-      "corruptionStatus": "unknown"
+      "stats": {
+        "maxHp": 7200,
+        "basicDamage": 180,
+        "skillPower": 400,
+        "armor": 85,
+        "reality": 100,
+        "attackInterval": 1.4,
+        "maxEnergy": 5000
+      },
+      "corruptionStatus": "unknown",
+      "startingStars": 3,
+      "unlockCost": {
+        "chips": 80
+      },
+      "statReferenceLevel": 1,
+      "growth": {
+        "maxHp": {
+          "m": 6480,
+          "n": 720
+        },
+        "basicDamage": {
+          "m": 162,
+          "n": 18
+        },
+        "skillPower": {
+          "m": 360,
+          "n": 40
+        }
+      },
+      "recruitment": {
+        "method": "chips"
+      }
     },
     {
       "id": "x",
       "name": "X",
-      "role": null,
-      "position": null,
+      "role": "Support",
+      "position": "Back",
       "skills": [],
-      "stats": {},
-      "corruptionStatus": "unknown"
+      "stats": {
+        "maxHp": 4800,
+        "basicDamage": 85,
+        "skillPower": 450,
+        "armor": 55,
+        "reality": 120,
+        "attackInterval": 1.5,
+        "maxEnergy": 4500
+      },
+      "corruptionStatus": "unknown",
+      "startingStars": 3,
+      "unlockCost": {
+        "chips": 80
+      },
+      "statReferenceLevel": 1,
+      "growth": {
+        "maxHp": {
+          "m": 4320,
+          "n": 480
+        },
+        "basicDamage": {
+          "m": 76.5,
+          "n": 8.5
+        },
+        "skillPower": {
+          "m": 405,
+          "n": 45
+        }
+      },
+      "recruitment": {
+        "method": "chips"
+      }
     },
     {
       "id": "two",
       "name": "Two",
-      "role": null,
-      "position": null,
+      "role": "Mixed",
+      "position": "Mid",
       "skills": [],
-      "stats": {},
-      "corruptionStatus": "unknown"
+      "stats": {
+        "maxHp": 7800,
+        "basicDamage": 200,
+        "skillPower": 420,
+        "armor": 100,
+        "reality": 100,
+        "attackInterval": 1.4,
+        "maxEnergy": 5000
+      },
+      "corruptionStatus": "unknown",
+      "startingStars": 3,
+      "unlockCost": {
+        "chips": 80
+      },
+      "statReferenceLevel": 1,
+      "growth": {
+        "maxHp": {
+          "m": 7020,
+          "n": 780
+        },
+        "basicDamage": {
+          "m": 180,
+          "n": 20
+        },
+        "skillPower": {
+          "m": 378,
+          "n": 42
+        }
+      },
+      "recruitment": {
+        "method": "chips"
+      }
     },
     {
       "id": "three",
@@ -376,6 +690,13 @@
           "m": 135,
           "n": 15
         }
+      },
+      "startingStars": 1,
+      "unlockCost": {
+        "chips": 0
+      },
+      "recruitment": {
+        "method": "dialogue"
       }
     },
     {
@@ -454,16 +775,53 @@
           "description": "...RUN.",
           "effectUnknown": true
         }
+      },
+      "startingStars": 1,
+      "unlockCost": {
+        "chips": 0
+      },
+      "recruitment": {
+        "method": "dialogue"
       }
     },
     {
       "id": "bomby",
       "name": "Bomby",
       "role": "Damage",
-      "position": null,
+      "position": "Mid",
       "corruptionStatus": "controlled",
-      "stats": {},
-      "skills": []
+      "stats": {
+        "maxHp": 950,
+        "basicDamage": 105,
+        "skillPower": 120,
+        "armor": 25,
+        "reality": 20,
+        "attackInterval": 1.5,
+        "maxEnergy": 1000
+      },
+      "skills": [],
+      "startingStars": 1,
+      "unlockCost": {
+        "chips": 10
+      },
+      "statReferenceLevel": 1,
+      "growth": {
+        "maxHp": {
+          "m": 855,
+          "n": 95
+        },
+        "basicDamage": {
+          "m": 94.5,
+          "n": 10.5
+        },
+        "skillPower": {
+          "m": 108,
+          "n": 12
+        }
+      },
+      "recruitment": {
+        "method": "featuredChips"
+      }
     }
   ]
 }
