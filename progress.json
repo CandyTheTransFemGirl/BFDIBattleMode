@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "player": {
+    "name": "ChatGPT",
+    "level": null,
+    "xp": null,
+    "currencies": {},
+    "inventory": {}
+  },
+  "heroes": {},
+  "team": [],
+  "campaign": {
+    "currentStage": null,
+    "cleared": []
+  },
+  "battle": null,
+  "history": []
+}
