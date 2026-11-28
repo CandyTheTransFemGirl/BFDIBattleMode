@@ -83,6 +83,20 @@
           "maxHpRatio": 0.25,
           "duration": 6
         }
+      },
+      "growth": {
+        "maxHp": {
+          "m": 585,
+          "n": 65
+        },
+        "basicDamage": {
+          "m": 40.5,
+          "n": 4.5
+        },
+        "skillPower": {
+          "m": 90,
+          "n": 10
+        }
       }
     },
     {
@@ -168,6 +182,20 @@
           "target": "self",
           "percent": 25,
           "duration": 6
+        }
+      },
+      "growth": {
+        "maxHp": {
+          "m": 945,
+          "n": 105
+        },
+        "basicDamage": {
+          "m": 76.5,
+          "n": 8.5
+        },
+        "skillPower": {
+          "m": 58.5,
+          "n": 6.5
         }
       }
     },
@@ -333,6 +361,20 @@
           "type": "energy",
           "target": "alliesExceptSelf",
           "amount": 100
+        }
+      },
+      "growth": {
+        "maxHp": {
+          "m": 810,
+          "n": 90
+        },
+        "basicDamage": {
+          "m": 58.5,
+          "n": 6.5
+        },
+        "skillPower": {
+          "m": 135,
+          "n": 15
         }
       }
     },
