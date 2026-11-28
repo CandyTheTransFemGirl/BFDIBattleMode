@@ -9,9 +9,9 @@
     "flower": "FlowerTPOT24VoteIcon.webp",
     "golfball": "GolfBallTPOT26VotingIcon.webp",
     "liy": "LiyTPOT24VoteIcon.webp",
-    "four": "assets/Four_Portrait.png",
-    "x": "assets/X_Portrait.png",
-    "two": "Two_Render.png",
+    "four": "CloneFour_NewPortrait.png",
+    "x": "NewCloneX_Portrait.png",
+    "two": "Clone_Two_NewRender.png",
     "three": "Three_Render.png",
     "six": "Six_Portrait.png",
     "bomby": "assets/upcoming/BombyTPOT24VoteIcon.webp"
@@ -45,12 +45,15 @@
       "Tpot_renders0054.webp"
     ],
     "four": [
+      "CloneFour_NewRender.png",
       "assets/FourRender.png"
     ],
     "x": [
+      "CloneX_NewRender.png",
       "assets/X_Render.png"
     ],
     "two": [
+      "Clone_Two_NewRender.png",
       "Two_Render.png"
     ],
     "three": [
@@ -75,5 +78,12 @@
     "golfball": "CorruptedPortrait_GB.png",
     "liy": "CorruptedPortrait_Liy.png",
     "bomby": "CorruptedPortrait_Bomby.png"
+  },
+  "corruptedRenders": {
+    "six": "Controlled_Echo_Render.png",
+    "three": "Corrupted_Three_Render.png"
+  },
+  "petrifiedRenders": {
+    "six": "StoneEchoRender.png"
   }
 }
