@@ -1,3 +1,44 @@
 {
-  "chapters": []
+  "chapters": [
+    {
+      "id": "chapter_1",
+      "name": "Chapter 1",
+      "stages": [
+        {
+          "id": "1-1",
+          "name": "Level 1",
+          "waves": [
+            {
+              "wave": 1,
+              "enemies": [
+                "vines_minion",
+                "robot_minion",
+                "scrap_minion"
+              ]
+            },
+            {
+              "wave": 2,
+              "enemies": [
+                "bug_minion",
+                "vines_minion",
+                "punchy_bot_minion"
+              ]
+            },
+            {
+              "wave": 3,
+              "enemies": [
+                "corrupted_firey",
+                "bug",
+                "corrupted_flower",
+                "bot_minion"
+              ]
+            }
+          ],
+          "rewards": {
+            "heroXp": 50
+          }
+        }
+      ]
+    }
+  ]
 }
