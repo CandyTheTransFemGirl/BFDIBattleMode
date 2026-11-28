@@ -13,7 +13,7 @@
     "x": "assets/X_Portrait.png",
     "two": "Two_Render.png",
     "three": "Three_Render.png",
-    "six": "Six_Render.png",
+    "six": "Six_Portrait.png",
     "bomby": "assets/upcoming/BombyTPOT24VoteIcon.webp"
   },
   "alternateArtwork": {
@@ -74,6 +74,6 @@
     "flower": "CorruptedPortrait_Flower.png",
     "golfball": "CorruptedPortrait_GB.png",
     "liy": "CorruptedPortrait_Liy.png",
-    "bomby": "CorruptedPortrait_Blocky.png"
+    "bomby": "CorruptedPortrait_Bomby.png"
   }
 }
