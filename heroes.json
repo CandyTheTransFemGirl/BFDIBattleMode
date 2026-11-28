@@ -381,11 +381,43 @@
     {
       "id": "six",
       "name": "Six",
-      "role": null,
-      "position": null,
-      "skills": [],
-      "stats": {},
-      "corruptionStatus": "unknown"
+      "role": "Mixed",
+      "position": "Front",
+      "skills": [
+        {
+          "rank": "White",
+          "name": "G_ET BACK",
+          "description": "Deals 700 damage to one enemy. This ability cannot be interrupted or prevented.",
+          "damage": 700,
+          "uninterruptible": true,
+          "unpreventable": true
+        },
+        {
+          "rank": "Green",
+          "name": "SAVE_YOU",
+          "description": "Intercepts a hit that would defeat an ally and receives only 25% of its damage.",
+          "incomingDamageRatio": 0.25
+        },
+        {
+          "rank": "Blue",
+          "name": "DODGE",
+          "description": "Automatically evades incoming attacks with a 75% chance.",
+          "dodgeChance": 0.75
+        },
+        {
+          "rank": "Red",
+          "name": "NO_ESCAPE",
+          "description": "...",
+          "effectUnknown": true
+        }
+      ],
+      "stats": {
+        "maxHp": 6600,
+        "maxEnergy": 6660,
+        "basicDamage": 125
+      },
+      "corruptionStatus": "free",
+      "statReferenceLevel": 3
     },
     {
       "id": "bomby",
