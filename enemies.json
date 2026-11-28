@@ -10,14 +10,24 @@
         "armor": 10,
         "reality": 15,
         "attackInterval": 1.8,
-        "maxEnergy": 0
+        "maxEnergy": 1000
       },
       "npc": true,
       "recruitable": false,
       "level": 1,
       "role": "Control",
       "position": "Mid",
-      "skills": []
+      "skills": [
+        {
+          "name": "Vine Tangle",
+          "description": "Roots the nearest opponent for 2 seconds and deals 45 fantastic damage.",
+          "damage": 45,
+          "damageType": "fantastic",
+          "rootDuration": 2,
+          "rank": "White",
+          "energyCost": 1000
+        }
+      ]
     },
     {
       "id": "robot_minion",
@@ -29,14 +39,23 @@
         "armor": 35,
         "reality": 10,
         "attackInterval": 1.6,
-        "maxEnergy": 0
+        "maxEnergy": 1000
       },
       "npc": true,
       "recruitable": false,
       "level": 1,
       "role": "Tank",
       "position": "Front",
-      "skills": []
+      "skills": [
+        {
+          "name": "Emergency Shield",
+          "description": "Gains a shield absorbing 180 damage for 5 seconds.",
+          "shield": 180,
+          "duration": 5,
+          "rank": "White",
+          "energyCost": 1000
+        }
+      ]
     },
     {
       "id": "scrap_minion",
@@ -48,14 +67,24 @@
         "armor": 15,
         "reality": 5,
         "attackInterval": 1.4,
-        "maxEnergy": 0
+        "maxEnergy": 1000
       },
       "npc": true,
       "recruitable": false,
       "level": 1,
       "role": "Damage",
       "position": "Front",
-      "skills": []
+      "skills": [
+        {
+          "name": "Scrap Toss",
+          "description": "Deals 110 normal damage to the farthest opponent.",
+          "damage": 110,
+          "damageType": "normal",
+          "target": "farthest",
+          "rank": "White",
+          "energyCost": 1000
+        }
+      ]
     },
     {
       "id": "bug_minion",
@@ -67,14 +96,24 @@
         "armor": 5,
         "reality": 5,
         "attackInterval": 0.9,
-        "maxEnergy": 0
+        "maxEnergy": 1000
       },
       "npc": true,
       "recruitable": false,
       "level": 1,
       "role": "Damage",
       "position": "Front",
-      "skills": []
+      "skills": [
+        {
+          "name": "Quick Pounce",
+          "description": "Deals two hits of 40 normal damage to the nearest opponent.",
+          "hits": 2,
+          "damagePerHit": 40,
+          "damageType": "normal",
+          "rank": "White",
+          "energyCost": 1000
+        }
+      ]
     },
     {
       "id": "punchy_bot_minion",
@@ -86,14 +125,24 @@
         "armor": 25,
         "reality": 10,
         "attackInterval": 1.5,
-        "maxEnergy": 0
+        "maxEnergy": 1000
       },
       "npc": true,
       "recruitable": false,
       "level": 1,
       "role": "Damage",
       "position": "Front",
-      "skills": []
+      "skills": [
+        {
+          "name": "Power Punch",
+          "description": "Deals 150 normal damage and stuns the nearest opponent for 1 second.",
+          "damage": 150,
+          "damageType": "normal",
+          "stunDuration": 1,
+          "rank": "White",
+          "energyCost": 1000
+        }
+      ]
     },
     {
       "id": "corrupted_firey",
@@ -112,14 +161,25 @@
         "armor": 5,
         "reality": 10,
         "attackInterval": 1.1,
-        "maxEnergy": 0
+        "maxEnergy": 1000
       },
       "npc": true,
       "recruitable": false,
       "level": 1,
       "role": "Damage",
       "position": "Mid",
-      "skills": []
+      "skills": [
+        {
+          "name": "Buzz Around",
+          "description": "Deals 70 fantastic damage and reduces the target's attack speed by 20% for 3 seconds.",
+          "damage": 70,
+          "damageType": "fantastic",
+          "attackSpeedReduction": 0.2,
+          "duration": 3,
+          "rank": "White",
+          "energyCost": 1000
+        }
+      ]
     },
     {
       "id": "corrupted_flower",
@@ -138,14 +198,24 @@
         "armor": 40,
         "reality": 15,
         "attackInterval": 1.7,
-        "maxEnergy": 0
+        "maxEnergy": 1000
       },
       "npc": true,
       "recruitable": false,
       "level": 1,
       "role": "Tank",
       "position": "Front",
-      "skills": []
+      "skills": [
+        {
+          "name": "Guard Protocol",
+          "description": "Grants itself and the lowest-HP ally a shield absorbing 120 damage for 5 seconds.",
+          "shield": 120,
+          "duration": 5,
+          "target": "selfAndLowestHpAlly",
+          "rank": "White",
+          "energyCost": 1000
+        }
+      ]
     }
   ]
 }
