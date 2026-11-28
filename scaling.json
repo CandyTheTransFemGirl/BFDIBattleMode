@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "description": "AU approximation inspired by DHBM community research; not an extracted Disney formula",
+  "levelFactor": {
+    "base": 1.037
+  },
+  "starFactor": {
+    "perExtraStar": 0.5
+  },
+  "rankFactors": {
+    "White": 1,
+    "Green": 1.15,
+    "Blue": 1.3,
+    "Purple": 1.5,
+    "Orange": 1.75,
+    "Red": 2,
+    "Yellow": 2.25
+  },
+  "formula": "round(m+n*levelFactor^ (level-1)*starFactor*rankFactor+bonuses)",
+  "bonusSources": [
+    "badges",
+    "redSkill",
+    "friendshipDisk"
+  ]
+}
