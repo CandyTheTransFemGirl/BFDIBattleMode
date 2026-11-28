@@ -425,7 +425,13 @@
         "basicDamage": 125
       },
       "corruptionStatus": "free",
-      "statReferenceLevel": 3
+      "statReferenceLevel": 3,
+      "battleBadge": {
+        "rank": "Yellow",
+        "name": "UNSTOPPABLE",
+        "description": "IAMT00P0WERFULHAHAHAHAHAHAHAHAHAHAHA",
+        "effectUnknown": true
+      }
     },
     {
       "id": "bomby",
