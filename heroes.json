@@ -1,3 +1,20 @@
 {
-  "heroes": []
+  "heroes": [
+    {
+      "id": "bubble",
+      "name": "Bubble",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {}
+    },
+    {
+      "id": "coiny",
+      "name": "Coiny",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {}
+    }
+  ]
 }
