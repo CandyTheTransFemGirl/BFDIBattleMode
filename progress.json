@@ -9,10 +9,24 @@
   },
   "heroes": {
     "bubble": {
-      "unlocked": true
+      "unlocked": true,
+      "level": 1,
+      "stars": 1,
+      "rank": "White",
+      "skillLevels": {
+        "White": 1
+      },
+      "xp": 0
     },
     "coiny": {
-      "unlocked": true
+      "unlocked": true,
+      "level": 1,
+      "stars": 1,
+      "rank": "White",
+      "skillLevels": {
+        "White": 1
+      },
+      "xp": 0
     }
   },
   "team": [
