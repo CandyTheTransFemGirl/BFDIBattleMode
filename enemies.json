@@ -3,27 +3,97 @@
     {
       "id": "vines_minion",
       "name": "Vines Minion",
-      "stats": {}
+      "stats": {
+        "maxHp": 420,
+        "basicDamage": 35,
+        "skillPower": 45,
+        "armor": 10,
+        "reality": 15,
+        "attackInterval": 1.8,
+        "maxEnergy": 0
+      },
+      "npc": true,
+      "recruitable": false,
+      "level": 1,
+      "role": "Control",
+      "position": "Mid",
+      "skills": []
     },
     {
       "id": "robot_minion",
       "name": "Robot Minion",
-      "stats": {}
+      "stats": {
+        "maxHp": 700,
+        "basicDamage": 45,
+        "skillPower": 20,
+        "armor": 35,
+        "reality": 10,
+        "attackInterval": 1.6,
+        "maxEnergy": 0
+      },
+      "npc": true,
+      "recruitable": false,
+      "level": 1,
+      "role": "Tank",
+      "position": "Front",
+      "skills": []
     },
     {
       "id": "scrap_minion",
       "name": "Scrap Minion",
-      "stats": {}
+      "stats": {
+        "maxHp": 350,
+        "basicDamage": 65,
+        "skillPower": 15,
+        "armor": 15,
+        "reality": 5,
+        "attackInterval": 1.4,
+        "maxEnergy": 0
+      },
+      "npc": true,
+      "recruitable": false,
+      "level": 1,
+      "role": "Damage",
+      "position": "Front",
+      "skills": []
     },
     {
       "id": "bug_minion",
       "name": "Bug Minion",
-      "stats": {}
+      "stats": {
+        "maxHp": 250,
+        "basicDamage": 40,
+        "skillPower": 10,
+        "armor": 5,
+        "reality": 5,
+        "attackInterval": 0.9,
+        "maxEnergy": 0
+      },
+      "npc": true,
+      "recruitable": false,
+      "level": 1,
+      "role": "Damage",
+      "position": "Front",
+      "skills": []
     },
     {
       "id": "punchy_bot_minion",
       "name": "Punchy Bot Minion",
-      "stats": {}
+      "stats": {
+        "maxHp": 600,
+        "basicDamage": 90,
+        "skillPower": 20,
+        "armor": 25,
+        "reality": 10,
+        "attackInterval": 1.5,
+        "maxEnergy": 0
+      },
+      "npc": true,
+      "recruitable": false,
+      "level": 1,
+      "role": "Damage",
+      "position": "Front",
+      "skills": []
     },
     {
       "id": "corrupted_firey",
@@ -35,7 +105,21 @@
     {
       "id": "bug",
       "name": "Bug",
-      "stats": {}
+      "stats": {
+        "maxHp": 320,
+        "basicDamage": 55,
+        "skillPower": 15,
+        "armor": 5,
+        "reality": 10,
+        "attackInterval": 1.1,
+        "maxEnergy": 0
+      },
+      "npc": true,
+      "recruitable": false,
+      "level": 1,
+      "role": "Damage",
+      "position": "Mid",
+      "skills": []
     },
     {
       "id": "corrupted_flower",
@@ -47,7 +131,21 @@
     {
       "id": "bot_minion",
       "name": "Bot Minion",
-      "stats": {}
+      "stats": {
+        "maxHp": 850,
+        "basicDamage": 55,
+        "skillPower": 20,
+        "armor": 40,
+        "reality": 15,
+        "attackInterval": 1.7,
+        "maxEnergy": 0
+      },
+      "npc": true,
+      "recruitable": false,
+      "level": 1,
+      "role": "Tank",
+      "position": "Front",
+      "skills": []
     }
   ]
 }
