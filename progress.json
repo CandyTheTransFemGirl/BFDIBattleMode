@@ -30,9 +30,9 @@
     },
     "three": {
       "unlocked": true,
-      "level": 5,
+      "level": 55,
       "stars": 1,
-      "rank": "White",
+      "rank": "Red",
       "skillLevels": {
         "White": 1
       },
