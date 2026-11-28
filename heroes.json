@@ -226,6 +226,24 @@
       "position": null,
       "skills": [],
       "stats": {}
+    },
+    {
+      "id": "four",
+      "name": "Four",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {},
+      "corruptionStatus": "unknown"
+    },
+    {
+      "id": "x",
+      "name": "X",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {},
+      "corruptionStatus": "unknown"
     }
   ]
 }
