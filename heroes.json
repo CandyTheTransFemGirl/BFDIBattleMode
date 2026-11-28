@@ -244,6 +244,33 @@
       "skills": [],
       "stats": {},
       "corruptionStatus": "unknown"
+    },
+    {
+      "id": "two",
+      "name": "Two",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {},
+      "corruptionStatus": "unknown"
+    },
+    {
+      "id": "three",
+      "name": "Three",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {},
+      "corruptionStatus": "unknown"
+    },
+    {
+      "id": "six",
+      "name": "Six",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {},
+      "corruptionStatus": "unknown"
     }
   ]
 }
