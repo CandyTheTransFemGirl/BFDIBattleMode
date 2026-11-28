@@ -104,7 +104,8 @@
       },
       "recruitment": {
         "method": "starter"
-      }
+      },
+      "corruptionStatus": "controlled"
     },
     {
       "id": "coiny",
@@ -211,7 +212,8 @@
       },
       "recruitment": {
         "method": "starter"
-      }
+      },
+      "corruptionStatus": "controlled"
     },
     {
       "id": "blocky",
@@ -745,7 +747,7 @@
         "maxEnergy": 6660,
         "basicDamage": 125
       },
-      "corruptionStatus": "free",
+      "corruptionStatus": "unknown",
       "statReferenceLevel": 3,
       "battleBadge": {
         "rank": "Yellow",
