@@ -50,6 +50,26 @@
         "White": 1
       },
       "xp": 50
+    },
+    "firey": {
+      "unlocked": true,
+      "level": 1,
+      "stars": 2,
+      "rank": "White",
+      "skillLevels": {
+        "White": 1
+      },
+      "xp": 0
+    },
+    "flower": {
+      "unlocked": true,
+      "level": 1,
+      "stars": 2,
+      "rank": "White",
+      "skillLevels": {
+        "White": 1
+      },
+      "xp": 0
     }
   },
   "team": [
@@ -88,7 +108,11 @@
         "heroXp": 50,
         "heroChips": {
           "bomby": 3
-        }
+        },
+        "unlockedHeroes": [
+          "firey",
+          "flower"
+        ]
       }
     }
   ],
