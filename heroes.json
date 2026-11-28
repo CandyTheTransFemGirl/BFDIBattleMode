@@ -430,7 +430,30 @@
         "rank": "Yellow",
         "name": "UNSTOPPABLE",
         "description": "IAMT00P0WERFULHAHAHAHAHAHAHAHAHAHAHA",
-        "effectUnknown": true
+        "effectUnknown": true,
+        "trigger": {
+          "type": "always",
+          "description": "ALWAYS"
+        },
+        "statBuff": {
+          "amount": 666
+        },
+        "lineupBuff": {
+          "description": "FRIENDS. 50+ BUFF"
+        },
+        "effectBuff": {
+          "type": "applyDebuff",
+          "target": "attackedEnemy",
+          "debuffId": "TERRIFY_DEBUFF",
+          "requiresEnhancement": true
+        }
+      },
+      "debuffs": {
+        "TERRIFY_DEBUFF": {
+          "name": "TERRIFY_DEBUFF",
+          "description": "...RUN.",
+          "effectUnknown": true
+        }
       }
     },
     {
