@@ -5,7 +5,11 @@
     "level": null,
     "xp": null,
     "currencies": {},
-    "inventory": {}
+    "inventory": {
+      "heroChips": {
+        "bomby": 3
+      }
+    }
   },
   "heroes": {
     "bubble": {
@@ -16,7 +20,7 @@
       "skillLevels": {
         "White": 1
       },
-      "xp": 0
+      "xp": 50
     },
     "coiny": {
       "unlocked": true,
@@ -26,7 +30,7 @@
       "skillLevels": {
         "White": 1
       },
-      "xp": 0
+      "xp": 50
     },
     "three": {
       "unlocked": true,
@@ -36,7 +40,7 @@
       "skillLevels": {
         "White": 1
       },
-      "xp": 0
+      "xp": 50
     },
     "six": {
       "unlocked": true,
@@ -44,7 +48,8 @@
       "rank": "White",
       "skillLevels": {
         "White": 1
-      }
+      },
+      "xp": 50
     }
   },
   "team": [
@@ -54,9 +59,43 @@
     "six"
   ],
   "campaign": {
-    "currentStage": null,
-    "cleared": []
+    "currentStage": "1-1",
+    "cleared": [
+      "1-1"
+    ],
+    "rescued": [
+      "firey",
+      "flower"
+    ]
   },
   "battle": null,
-  "history": []
+  "history": [
+    {
+      "stageId": "1-1",
+      "result": "victory",
+      "durationSeconds": 26,
+      "team": [
+        "bubble",
+        "coiny",
+        "three",
+        "six"
+      ],
+      "rescued": [
+        "firey",
+        "flower"
+      ],
+      "rewards": {
+        "heroXp": 50,
+        "heroChips": {
+          "bomby": 3
+        }
+      }
+    }
+  ],
+  "eventProgress": {
+    "bomby-1795877663359": {
+      "chipsEarned": 3,
+      "victories": 1
+    }
+  }
 }
