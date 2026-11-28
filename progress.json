@@ -37,12 +37,16 @@
         "White": 1
       },
       "xp": 0
+    },
+    "six": {
+      "unlocked": true
     }
   },
   "team": [
     "bubble",
     "coiny",
-    "three"
+    "three",
+    "six"
   ],
   "campaign": {
     "currentStage": null,
