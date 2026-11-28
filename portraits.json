@@ -39,5 +39,16 @@
       "Tpot_renders0054.webp"
     ]
   },
-  "unidentified": []
+  "unidentified": [],
+  "corruptedPortraits": {
+    "blocky": "CorruptedPortrait_Blocky.png",
+    "bubble": "CorruptedPortrait_Bubble.png",
+    "coiny": "CorruptedPortrait_Coiny.png",
+    "david": "CorruptedPortrait_David.png",
+    "eraser": "CorruptedPortrait_Eraser.png",
+    "firey": "CorruptedPortrait_Firey.png",
+    "flower": "CorruptedPortrait_Flower.png",
+    "golfball": "CorruptedPortrait_GB.png",
+    "liy": "CorruptedPortrait_Liy.png"
+  }
 }
