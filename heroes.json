@@ -44,12 +44,6 @@
           "description": "Bubble Barrier also grants allies 15% attack speed for 6 seconds.",
           "attackSpeedBonus": 0.15,
           "duration": 6
-        },
-        {
-          "rank": "Yellow",
-          "name": "Unpoppable Spirit",
-          "description": "The first Bubble Barrier each battle is 25% stronger.",
-          "firstBarrierBonus": 0.25
         }
       ],
       "stats": {
@@ -64,6 +58,31 @@
       "basicAttack": {
         "name": "Bubble Bounce",
         "description": "Bounces a small bubble at the nearest enemy for basic damage."
+      },
+      "battleBadge": {
+        "rank": "Yellow",
+        "name": "Unpoppable Spirit",
+        "unlockCurrency": "Megabits",
+        "trigger": {
+          "type": "alliesShielded",
+          "count": 3
+        },
+        "statBuff": {
+          "stat": "skillPower",
+          "percent": 10
+        },
+        "lineupBuff": {
+          "role": "Support",
+          "stat": "maxHp",
+          "percentPerHero": 5
+        },
+        "effectBuff": {
+          "requiresEnhancement": true,
+          "type": "shield",
+          "target": "self",
+          "maxHpRatio": 0.25,
+          "duration": 6
+        }
       }
     },
     {
@@ -111,12 +130,6 @@
           "description": "Slap Frenzy grants Coiny a shield equal to 15% max HP for 5 seconds.",
           "shieldHpRatio": 0.15,
           "duration": 5
-        },
-        {
-          "rank": "Yellow",
-          "name": "Double Trouble",
-          "description": "Slap Frenzy gains a fourth hit.",
-          "extraHits": 1
         }
       ],
       "stats": {
@@ -131,6 +144,31 @@
       "basicAttack": {
         "name": "Coin Slap",
         "description": "Slaps the nearest enemy for basic damage."
+      },
+      "battleBadge": {
+        "rank": "Yellow",
+        "name": "Double Trouble",
+        "unlockCurrency": "Megabits",
+        "trigger": {
+          "type": "basicAttacksPerformed",
+          "count": 5
+        },
+        "statBuff": {
+          "stat": "basicDamage",
+          "percent": 10
+        },
+        "lineupBuff": {
+          "role": "Damage",
+          "stat": "basicDamage",
+          "percentPerHero": 5
+        },
+        "effectBuff": {
+          "requiresEnhancement": true,
+          "type": "attackSpeed",
+          "target": "self",
+          "percent": 25,
+          "duration": 6
+        }
       }
     }
   ]
