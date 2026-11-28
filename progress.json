@@ -39,7 +39,12 @@
       "xp": 0
     },
     "six": {
-      "unlocked": true
+      "unlocked": true,
+      "level": 3,
+      "rank": "White",
+      "skillLevels": {
+        "White": 1
+      }
     }
   },
   "team": [
