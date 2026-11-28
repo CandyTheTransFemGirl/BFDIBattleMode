@@ -170,6 +170,62 @@
           "duration": 6
         }
       }
+    },
+    {
+      "id": "blocky",
+      "name": "Blocky",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {}
+    },
+    {
+      "id": "david",
+      "name": "David",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {}
+    },
+    {
+      "id": "eraser",
+      "name": "Eraser",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {}
+    },
+    {
+      "id": "firey",
+      "name": "Firey",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {}
+    },
+    {
+      "id": "flower",
+      "name": "Flower",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {}
+    },
+    {
+      "id": "golfball",
+      "name": "Golf Ball",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {}
+    },
+    {
+      "id": "liy",
+      "name": "Liy",
+      "role": null,
+      "position": null,
+      "skills": [],
+      "stats": {}
     }
   ]
 }
