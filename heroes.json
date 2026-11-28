@@ -3,18 +3,135 @@
     {
       "id": "bubble",
       "name": "Bubble",
-      "role": null,
-      "position": null,
-      "skills": [],
-      "stats": {}
+      "role": "Support",
+      "position": "Back",
+      "skills": [
+        {
+          "rank": "White",
+          "name": "Bubble Barrier",
+          "description": "Shields all allies for 220 + 50% skill power for 6 seconds.",
+          "energyCost": 1000,
+          "shieldBase": 220,
+          "skillPowerRatio": 0.5,
+          "duration": 6
+        },
+        {
+          "rank": "Green",
+          "name": "Yoylecake!",
+          "description": "Every 12 seconds, heals the lowest-HP ally for 140 + 60% skill power.",
+          "cooldown": 12,
+          "healBase": 140,
+          "skillPowerRatio": 0.6
+        },
+        {
+          "rank": "Blue",
+          "name": "Float Away",
+          "description": "Every 15 seconds, evades the next incoming attack within 4 seconds.",
+          "cooldown": 15,
+          "duration": 4
+        },
+        {
+          "rank": "Purple",
+          "name": "Pop Protection",
+          "description": "Once per battle, when HP falls below 25%, gains a shield equal to 35% of max HP for 5 seconds.",
+          "threshold": 0.25,
+          "shieldHpRatio": 0.35,
+          "duration": 5
+        },
+        {
+          "rank": "Red",
+          "name": "Friendship Bubble",
+          "description": "Bubble Barrier also grants allies 15% attack speed for 6 seconds.",
+          "attackSpeedBonus": 0.15,
+          "duration": 6
+        },
+        {
+          "rank": "Yellow",
+          "name": "Unpoppable Spirit",
+          "description": "The first Bubble Barrier each battle is 25% stronger.",
+          "firstBarrierBonus": 0.25
+        }
+      ],
+      "stats": {
+        "maxHp": 650,
+        "basicDamage": 45,
+        "skillPower": 100,
+        "armor": 10,
+        "reality": 30,
+        "attackInterval": 1.5,
+        "maxEnergy": 1000
+      },
+      "basicAttack": {
+        "name": "Bubble Bounce",
+        "description": "Bounces a small bubble at the nearest enemy for basic damage."
+      }
     },
     {
       "id": "coiny",
       "name": "Coiny",
-      "role": null,
-      "position": null,
-      "skills": [],
-      "stats": {}
+      "role": "Damage",
+      "position": "Front",
+      "skills": [
+        {
+          "rank": "White",
+          "name": "Slap Frenzy",
+          "description": "Hits the nearest enemy three times, each dealing 90% basic damage + 25% skill power.",
+          "energyCost": 1000,
+          "hits": 3,
+          "basicDamageRatio": 0.9,
+          "skillPowerRatio": 0.25
+        },
+        {
+          "rank": "Green",
+          "name": "Coin Toss",
+          "description": "Every 8 seconds, tosses a coin at the farthest enemy for 110 + 40% skill power damage.",
+          "cooldown": 8,
+          "damageBase": 110,
+          "skillPowerRatio": 0.4
+        },
+        {
+          "rank": "Blue",
+          "name": "Heads or Tails",
+          "description": "Every fourth basic attack deals 50% bonus damage and briefly slows the target by 20% for 3 seconds.",
+          "attackCount": 4,
+          "bonusDamage": 0.5,
+          "slow": 0.2,
+          "duration": 3
+        },
+        {
+          "rank": "Purple",
+          "name": "Never Back Down",
+          "description": "Below 50% HP, gains 20% basic damage until healed above the threshold.",
+          "threshold": 0.5,
+          "basicDamageBonus": 0.2
+        },
+        {
+          "rank": "Red",
+          "name": "Shiny Comeback",
+          "description": "Slap Frenzy grants Coiny a shield equal to 15% max HP for 5 seconds.",
+          "shieldHpRatio": 0.15,
+          "duration": 5
+        },
+        {
+          "rank": "Yellow",
+          "name": "Double Trouble",
+          "description": "Slap Frenzy gains a fourth hit.",
+          "extraHits": 1
+        }
+      ],
+      "stats": {
+        "maxHp": 1050,
+        "basicDamage": 85,
+        "skillPower": 65,
+        "armor": 35,
+        "reality": 15,
+        "attackInterval": 1.2,
+        "maxEnergy": 1000
+      },
+      "basicAttack": {
+        "name": "Coin Slap",
+        "description": "Slaps the nearest enemy for basic damage."
+      }
     }
   ]
 }
