@@ -7,8 +7,18 @@
     "currencies": {},
     "inventory": {}
   },
-  "heroes": {},
-  "team": [],
+  "heroes": {
+    "bubble": {
+      "unlocked": true
+    },
+    "coiny": {
+      "unlocked": true
+    }
+  },
+  "team": [
+    "bubble",
+    "coiny"
+  ],
   "campaign": {
     "currentStage": null,
     "cleared": []
