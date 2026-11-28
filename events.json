@@ -6,7 +6,9 @@
       "title": "Featured Contestant: Bomby",
       "startAt": "2026-11-28T14:54:23.354Z",
       "endAt": "2026-11-30T17:55:00.000Z",
-      "description": "Play Levels to get bomby chips!\nLimited Time Event!"
+      "description": "Play Levels to get bomby chips!\nLimited Time Event!",
+      "chipsPerWin": 3,
+      "rewardOn": "everyClear"
     }
   ]
 }
