@@ -10,6 +10,14 @@
       "chipsPerWin": 3,
       "rewardOn": "everyClear",
       "chipsRequired": 10
+    },
+    {
+      "id": "peashooter-1795879232670",
+      "heroId": "peashooter",
+      "title": "PvZ Crossover!",
+      "startAt": "2026-12-03T15:00:00.000Z",
+      "endAt": "2026-12-10T20:10:00.000Z",
+      "description": "PvZ collab time!!"
     }
   ]
 }
