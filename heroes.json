@@ -701,7 +701,7 @@
     },
     {
       "id": "six",
-      "name": "Six",
+      "name": "Echo",
       "role": "Mixed",
       "position": "Front",
       "skills": [
@@ -782,7 +782,10 @@
       },
       "recruitment": {
         "method": "dialogue"
-      }
+      },
+      "formerName": "Clone Six",
+      "autonomous": true,
+      "affiliation": "Independent"
     },
     {
       "id": "bomby",
