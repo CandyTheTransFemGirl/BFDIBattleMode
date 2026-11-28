@@ -859,6 +859,23 @@
         "maxEnergy": 950
       },
       "skills": []
+    },
+    {
+      "id": "crazydave",
+      "name": "Crazy Dave",
+      "role": "Support",
+      "position": "Mid",
+      "corruptionStatus": "unknown",
+      "stats": {
+        "maxHp": 1000,
+        "basicDamage": 65,
+        "skillPower": 950,
+        "armor": 100,
+        "reality": 500,
+        "attackInterval": 35,
+        "maxEnergy": 1200
+      },
+      "skills": []
     }
   ]
 }
