@@ -10,7 +10,10 @@
     "golfball": "GolfBallTPOT26VotingIcon.webp",
     "liy": "LiyTPOT24VoteIcon.webp",
     "four": "assets/Four_Portrait.png",
-    "x": "assets/X_Portrait.png"
+    "x": "assets/X_Portrait.png",
+    "two": "Two_Render.png",
+    "three": "Three_Render.png",
+    "six": "Six_Render.png"
   },
   "alternateArtwork": {
     "blocky": [
@@ -45,6 +48,15 @@
     ],
     "x": [
       "assets/X_Render.png"
+    ],
+    "two": [
+      "Two_Render.png"
+    ],
+    "three": [
+      "Three_Render.png"
+    ],
+    "six": [
+      "Six_Render.png"
     ]
   },
   "unidentified": [],
