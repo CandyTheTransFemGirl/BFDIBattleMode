@@ -13,7 +13,8 @@
     "x": "assets/X_Portrait.png",
     "two": "Two_Render.png",
     "three": "Three_Render.png",
-    "six": "Six_Render.png"
+    "six": "Six_Render.png",
+    "bomby": "assets/upcoming/BombyTPOT24VoteIcon.webp"
   },
   "alternateArtwork": {
     "blocky": [
@@ -57,6 +58,9 @@
     ],
     "six": [
       "Six_Render.png"
+    ],
+    "bomby": [
+      "assets/upcoming/Tpot_renders0015.webp"
     ]
   },
   "unidentified": [],
@@ -69,6 +73,7 @@
     "firey": "CorruptedPortrait_Firey.png",
     "flower": "CorruptedPortrait_Flower.png",
     "golfball": "CorruptedPortrait_GB.png",
-    "liy": "CorruptedPortrait_Liy.png"
+    "liy": "CorruptedPortrait_Liy.png",
+    "bomby": "CorruptedPortrait_Blocky.png"
   }
 }

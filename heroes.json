@@ -386,6 +386,15 @@
       "skills": [],
       "stats": {},
       "corruptionStatus": "unknown"
+    },
+    {
+      "id": "bomby",
+      "name": "Bomby",
+      "role": "Damage",
+      "position": null,
+      "corruptionStatus": "controlled",
+      "stats": {},
+      "skills": []
     }
   ]
 }
