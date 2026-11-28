@@ -825,6 +825,23 @@
       "recruitment": {
         "method": "featuredChips"
       }
+    },
+    {
+      "id": "peashooter",
+      "name": "Peashooter",
+      "role": "Damage",
+      "position": "Front",
+      "corruptionStatus": "controlled",
+      "stats": {
+        "maxHp": 300,
+        "basicDamage": 50,
+        "skillPower": 1000,
+        "armor": 25,
+        "reality": 50,
+        "attackInterval": 1.5,
+        "maxEnergy": 1000
+      },
+      "skills": []
     }
   ]
 }
