@@ -25,12 +25,19 @@
     ],
     "bubble": [
       "Tpot_renders0058.webp"
+    ],
+    "coiny": [
+      "Tpot_renders0009.webp"
+    ],
+    "eraser": [
+      "Tpot_renders0037.webp"
+    ],
+    "golfball": [
+      "Tpot_renders0038.webp"
+    ],
+    "liy": [
+      "Tpot_renders0054.webp"
     ]
   },
-  "unidentified": [
-    "Tpot_renders0009.webp",
-    "Tpot_renders0037.webp",
-    "Tpot_renders0038.webp",
-    "Tpot_renders0054.webp"
-  ]
+  "unidentified": []
 }
