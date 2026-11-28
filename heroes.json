@@ -405,6 +405,14 @@
           "dodgeChance": 0.75
         },
         {
+          "rank": "Purple",
+          "name": "CANTRUNFR0M_ME",
+          "description": "If Six is defeated, something mysterious happens to the enemy who defeated it.",
+          "trigger": "onDefeat",
+          "target": "defeatingEnemy",
+          "effectUnknown": true
+        },
+        {
           "rank": "Red",
           "name": "NO_ESCAPE",
           "description": "...",
