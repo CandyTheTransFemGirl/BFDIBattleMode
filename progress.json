@@ -20,7 +20,10 @@
       "skillLevels": {
         "White": 1
       },
-      "xp": 50
+      "xp": 50,
+      "available": false,
+      "storyStatus": "missing",
+      "corruptionStatus": "controlled"
     },
     "coiny": {
       "unlocked": true,
@@ -30,7 +33,10 @@
       "skillLevels": {
         "White": 1
       },
-      "xp": 50
+      "xp": 50,
+      "available": false,
+      "storyStatus": "missing",
+      "corruptionStatus": "controlled"
     },
     "three": {
       "unlocked": true,
@@ -49,7 +55,11 @@
       "skillLevels": {
         "White": 1
       },
-      "xp": 50
+      "xp": 50,
+      "available": false,
+      "storyStatus": "missing",
+      "corruptionStatus": "unknown",
+      "lastKnownCondition": "petrified"
     },
     "firey": {
       "unlocked": true,
@@ -73,10 +83,9 @@
     }
   },
   "team": [
-    "bubble",
-    "coiny",
     "three",
-    "six"
+    "firey",
+    "flower"
   ],
   "campaign": {
     "currentStage": "1-1",
@@ -86,7 +95,25 @@
     "rescued": [
       "firey",
       "flower"
-    ]
+    ],
+    "storyStatus": {
+      "bubble": {
+        "location": "unknown",
+        "corruptionStatus": "controlled",
+        "knownToTeam": false
+      },
+      "coiny": {
+        "location": "unknown",
+        "corruptionStatus": "controlled",
+        "knownToTeam": false
+      },
+      "six": {
+        "location": "unknown",
+        "corruptionStatus": "unknown",
+        "lastKnownCondition": "petrified",
+        "knownToTeam": false
+      }
+    }
   },
   "battle": null,
   "history": [
@@ -114,6 +141,16 @@
           "flower"
         ]
       }
+    },
+    {
+      "type": "story",
+      "afterStage": "1-1",
+      "event": "One abducts Bubble and Coiny; Echo is petrified and subsequently disappears",
+      "unavailable": [
+        "bubble",
+        "coiny",
+        "six"
+      ]
     }
   ],
   "eventProgress": {
