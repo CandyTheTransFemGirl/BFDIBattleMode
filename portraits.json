@@ -1,3 +1,34 @@
 {
-  "portraits": {}
+  "portraits": {
+    "blocky": "BlockyTPOT24VoteIcon.webp",
+    "bubble": "BubbleTPOT24VoteIcon.webp",
+    "coiny": "COINYTPOT25.webp",
+    "david": "DavidTPOT24VoteIcon.webp",
+    "eraser": "EraserTPOT24VoteIcon.webp",
+    "firey": "FireyTPOT24VoteIcon.webp",
+    "flower": "FlowerTPOT24VoteIcon.webp",
+    "golfball": "GolfBallTPOT26VotingIcon.webp",
+    "liy": "LiyTPOT24VoteIcon.webp"
+  },
+  "alternateArtwork": {
+    "blocky": [
+      "Blocky_tpot25.webp"
+    ],
+    "david": [
+      "HD_David.webp"
+    ],
+    "firey": [
+      "Firey_TPOT25Intro.webp"
+    ],
+    "flower": [
+      "Flower_in_tpot25_montage.webp"
+    ]
+  },
+  "unidentified": [
+    "Tpot_renders0009.webp",
+    "Tpot_renders0037.webp",
+    "Tpot_renders0038.webp",
+    "Tpot_renders0054.webp",
+    "Tpot_renders0058.webp"
+  ]
 }
