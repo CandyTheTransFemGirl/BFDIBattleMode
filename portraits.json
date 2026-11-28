@@ -8,7 +8,9 @@
     "firey": "FireyTPOT24VoteIcon.webp",
     "flower": "FlowerTPOT24VoteIcon.webp",
     "golfball": "GolfBallTPOT26VotingIcon.webp",
-    "liy": "LiyTPOT24VoteIcon.webp"
+    "liy": "LiyTPOT24VoteIcon.webp",
+    "four": "assets/Four_Portrait.png",
+    "x": "assets/X_Portrait.png"
   },
   "alternateArtwork": {
     "blocky": [
@@ -37,6 +39,12 @@
     ],
     "liy": [
       "Tpot_renders0054.webp"
+    ],
+    "four": [
+      "assets/FourRender.png"
+    ],
+    "x": [
+      "assets/X_Render.png"
     ]
   },
   "unidentified": [],
