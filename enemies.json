@@ -1,3 +1,53 @@
 {
-  "enemies": []
+  "enemies": [
+    {
+      "id": "vines_minion",
+      "name": "Vines Minion",
+      "stats": {}
+    },
+    {
+      "id": "robot_minion",
+      "name": "Robot Minion",
+      "stats": {}
+    },
+    {
+      "id": "scrap_minion",
+      "name": "Scrap Minion",
+      "stats": {}
+    },
+    {
+      "id": "bug_minion",
+      "name": "Bug Minion",
+      "stats": {}
+    },
+    {
+      "id": "punchy_bot_minion",
+      "name": "Punchy Bot Minion",
+      "stats": {}
+    },
+    {
+      "id": "corrupted_firey",
+      "name": "Corrupted Firey",
+      "heroId": "firey",
+      "corrupted": true,
+      "stats": {}
+    },
+    {
+      "id": "bug",
+      "name": "Bug",
+      "stats": {}
+    },
+    {
+      "id": "corrupted_flower",
+      "name": "Corrupted Flower",
+      "heroId": "flower",
+      "corrupted": true,
+      "stats": {}
+    },
+    {
+      "id": "bot_minion",
+      "name": "Bot Minion",
+      "stats": {}
+    }
+  ]
 }
