@@ -257,11 +257,84 @@
     {
       "id": "three",
       "name": "Three",
-      "role": null,
-      "position": null,
-      "skills": [],
-      "stats": {},
-      "corruptionStatus": "unknown"
+      "role": "Control",
+      "position": "Mid",
+      "skills": [
+        {
+          "rank": "White",
+          "name": "Yoylite Resonance",
+          "energyCost": 1000,
+          "damageBase": 80,
+          "skillPowerRatio": 0.6,
+          "stunDuration": 2,
+          "description": "Deals 80 + 60% skill power damage to all enemies and stuns them for 2 seconds."
+        },
+        {
+          "rank": "Green",
+          "name": "You Need My Help",
+          "cooldown": 12,
+          "energyGranted": 150,
+          "description": "Grants 150 energy to the ally other than Three with the lowest energy every 12 seconds."
+        },
+        {
+          "rank": "Blue",
+          "name": "Reality Check",
+          "cooldown": 10,
+          "skillPowerReduction": 0.2,
+          "duration": 5,
+          "description": "Reduces the highest-skill-power enemy's skill power by 20% for 5 seconds every 10 seconds."
+        },
+        {
+          "rank": "Purple",
+          "name": "Shared Power",
+          "skillPowerBonus": 0.12,
+          "description": "All other allies gain 12% skill power while Three is active."
+        },
+        {
+          "rank": "Red",
+          "name": "Listen to Me!",
+          "controlDurationBonus": 0.5,
+          "description": "Yoylite Resonance removes one positive effect from each enemy and stuns for an additional 0.5 seconds."
+        }
+      ],
+      "stats": {
+        "maxHp": 900,
+        "basicDamage": 65,
+        "skillPower": 150,
+        "armor": 20,
+        "reality": 50,
+        "attackInterval": 1.4,
+        "maxEnergy": 1000
+      },
+      "corruptionStatus": "free",
+      "basicAttack": {
+        "name": "Energy Pulse",
+        "description": "Projects an energy pulse at the nearest enemy."
+      },
+      "battleBadge": {
+        "rank": "Yellow",
+        "name": "The Truth",
+        "unlockCurrency": "Megabits",
+        "trigger": {
+          "type": "enemiesStunned",
+          "count": 3
+        },
+        "statBuff": {
+          "stat": "skillPower",
+          "percent": 10
+        },
+        "lineupBuff": {
+          "role": "Control",
+          "stat": "reality",
+          "percentPerHero": 5
+        },
+        "effectBuff": {
+          "requiresEnhancement": true,
+          "type": "energy",
+          "target": "alliesExceptSelf",
+          "amount": 100
+        }
+      }
     },
     {
       "id": "six",
